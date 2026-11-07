@@ -88,3 +88,6 @@ requirements = scripts/KlipperScreen-requirements.txt
 system_dependencies = scripts/system-dependencies.json
 managed_services = KlipperScreen
 
+[spoolman]
+server = http://localhost:7912
+
